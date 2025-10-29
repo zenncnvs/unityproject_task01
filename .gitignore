@@ -5,7 +5,12 @@
 [Ll]ogs/
 [Oo]bj/
 [Mm]emoryCaptures/
+UserSettings/
 .gradle/
+.DS_Store
 .vscode/
 .idea/
-.DS_Store
+*.apk
+*.aab
+*.mp4
+*.zip
