@@ -1,0 +1,5 @@
+C:/Users/agust/Aisaa_ARMarker/.utmp/RelWithDebInfo/2x2s6v4d/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/agust/Aisaa_ARMarker/.utmp/RelWithDebInfo/2x2s6v4d/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/agust/Aisaa_ARMarker/.utmp/RelWithDebInfo/2x2s6v4d/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/agust/Aisaa_ARMarker/.utmp/RelWithDebInfo/2x2s6v4d/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/agust/Aisaa_ARMarker/.utmp/RelWithDebInfo/2x2s6v4d/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
